@@ -66,7 +66,7 @@ Meeting notes:
 * Finished the UI Design 
 * Pushed code under ReshmaUIBranch and UI Branches in the Github repository  
 
-#Meeting date: 2/25/2025
+# Meeting date: 2/25/2025
 Time: 5:00 pm – 6:45 pm 
  Duration: 1 hour 45 minutes 
  Team Members: ALL 
@@ -77,7 +77,7 @@ Meeting notes:
 * Validated safety checks before deletion 
 * Reviewed documentation requirements for the functional requirements section 
 
-#Meeting date: 3/2/2025
+# Meeting date: 3/2/2025
 Time: 7:00 pm – 9:00 pm 
  Duration: 2 hours 
  Team Members: Reshma, Kaavya 
@@ -88,7 +88,7 @@ Meeting notes:
 * Created consistent styles for all forms 
 * Final cleanup of unused code and image resources 
 
-#Meeting date: 3/9/2025
+# Meeting date: 3/9/2025
 Time: 8:00 pm – 9:30 pm 
  Duration: 1 hour 30 minutes 
  Team Members: ALL 
@@ -110,7 +110,7 @@ Meeting notes:
 * Re-tested Update and Malware buttons 
 * Cleaned styling to support a consistent design system 
 
-#Meeting date: 3/23/2025
+# Meeting date: 3/23/2025
 Time: 6:30 pm – 8:00 pm 
  Duration: 1 hour 30 minutes 
  Team Members: ALL 
@@ -122,7 +122,7 @@ Meeting notes:
 * Added code comments for all major methods 
 * Created release candidate zip build for demo 
 
-#Meeting date: 4/6/2025
+# Meeting date: 4/6/2025
 Time: 6:30 pm – 8:00 pm 
  Duration: 1 hour 30 minutes 
  Team Members: ALL 
@@ -134,7 +134,7 @@ Meeting notes:
 * Added code comments for all major methods 
 * Created release candidate zip build for demo 
 
-#Meeting date: 4/13/2025
+# Meeting date: 4/13/2025
 Time: 6:00 pm – 8:00 pm 
  Duration: 2 hours 
  Team Members: ALL 
