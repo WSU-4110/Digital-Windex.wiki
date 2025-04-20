@@ -6,20 +6,20 @@ Date: Feburary 18th, 2025
 ***
  
 * Angelo
-* Start Doing:
-* Keep Doing:
+ *  Start Doing:
+ *  Keep Doing:
 
 * Kaavya 
-* Start Doing:
-* Keep Doing:
+ * Start Doing:
+ *  Keep Doing:
 
 * Clara
 * Start Doing:
 * Keep Doing:
 
 * Harini 
-* Start Doing:
-* Keep Doing:
+ * Start Doing:
+ * Keep Doing:
 
 * Reshma 
 * Started Doing: Designing the first draft of how the UI would look and the features that are included in the project. 
