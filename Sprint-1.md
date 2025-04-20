@@ -6,8 +6,8 @@ Date: Feburary 18th, 2025
 ***
  
 * Angelo
- *  Start Doing:
- *  Keep Doing:
+** Start Doing:
+** Keep Doing:
 
 * Kaavya 
  * Start Doing:
