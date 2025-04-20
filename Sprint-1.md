@@ -30,5 +30,5 @@ Date: Feburary 18th, 2025
 ***
 
 * Continue Doing: Maintain regular communication about feature implementation and problem-solving strategies to ensure alignment across the team.
-* Start doing: Making adjustments Begin making UI and functionality adjustments based on feedback and requirements to complete the planned tasks for the first sprint.
-* Stop postponing tasks that can be completed quickly to stay on track with sprint goals.
+* Start doing: Making adjustments. Begin making UI and functionality adjustments based on feedback and requirements to complete the planned tasks for the first sprint.
+* Stop doing: Stop postponing tasks that can be completed quickly to stay on track with sprint goals.
