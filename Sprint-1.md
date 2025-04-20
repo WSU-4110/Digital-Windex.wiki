@@ -1,20 +1,34 @@
 # Sprint 1 Retrospective
-### Date: Feburary 18th, 2025
+Date: Feburary 18th, 2025
 
 ## Individuals
 
 ***
  
 * Angelo
+* Start Doing:
+* Keep Doing:
 
 * Kaavya 
+* Start Doing:
+* Keep Doing:
 
 * Clara
+* Start Doing:
+* Keep Doing:
 
 * Harini 
+* Start Doing:
+* Keep Doing:
 
 * Reshma 
-* * Started Doing: Designing the first draft of how the UI would look and the features that are included in the project. 
-* * Keep Doing: Planning with the team members for the frontend development. 
+* Started Doing: Designing the first draft of how the UI would look and the features that are included in the project. 
+* Keep Doing: Planning with the team members for the frontend development. 
 
+## Group
 
+***
+
+* Continue Doing: Maintain regular communication about feature implementation and problem-solving strategies to ensure alignment across the team.
+* Start doing: Making adjustments Begin making UI and functionality adjustments based on feedback and requirements to complete the planned tasks for the first sprint.
+* Stop postponing tasks that can be completed quickly to stay on track with sprint goals.
