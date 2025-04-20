@@ -22,7 +22,7 @@ Date: March 5th, 2025
  * Keep Doing:
 
 ### Reshma 
-* StartDoi ng: Finishing up the front end and adding the updates page. 
+* Star tDoing: Finishing up the front end and adding the updates page. 
 * Keep Doing: Planning with the team members for the frontend development. Adding and updating new features in the front end. Debugging.
 
 ## Group
