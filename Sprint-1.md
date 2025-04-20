@@ -5,23 +5,23 @@ Date: Feburary 18th, 2025
 
 ***
  
-* Angelo
-   Start Doing:
-   Keep Doing:
+### Angelo
+   * Start Doing:
+   * Keep Doing:
 
-* Kaavya 
-   Start Doing:
-   Keep Doing:
+### Kaavya 
+   * Start Doing:
+   * Keep Doing:
 
-* Clara
+### Clara
 * Start Doing:
 * Keep Doing:
 
-* Harini 
+### Harini 
  * Start Doing:
  * Keep Doing:
 
-* Reshma 
+### Reshma 
 * Started Doing: Designing the first draft of how the UI would look and the features that are included in the project. 
 * Keep Doing: Planning with the team members for the frontend development. 
 
