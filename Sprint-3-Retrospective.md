@@ -16,9 +16,9 @@ Date: March 15th, 2025
    * Lessons Learned:
 
 ### Clara
-   * What went well:
-   * Challenges:
-   * Lessons Learned:
+   * What went well: producing functional code, working with backend and frontend where necessary, team cooperation and effective collaboration.
+   * Challenges: learning C# and github, effectively coordinating all the team files, learning effective software development techniques simultaneously to the project, so they couldn't be utilized from the start.
+   * Lessons Learned: effective software development techniques, how to effectively use github and .NET and C#, how to make a desktop application that directly interfaces with the command prompt tool.
 
 ### Harini 
    * What went well:
