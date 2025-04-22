@@ -11,9 +11,9 @@ Date: March 15th, 2025
    * Lessons Learned: Communication is key and work needs to be split up clearly from the beginning. Code reviews are essential to be efficient.
 
 ### Kaavya 
-   * What went well: 
-   * Challenges:
-   * Lessons Learned:
+   * What went well: Built a clean and functional UI with smooth navigation, added key features like buttons and branding, and improved user experience through testing and feedback. Team coordination made debugging and development more efficient.
+   * Challenges: Getting comfortable with GitHub and .NET took time, especially managing merge conflicts. Navigating forms within the same window and maintaining a consistent layout across pages also posed some difficulty.
+   * Lessons Learned: Gained confidence in using GitHub for collaboration, learned the fundamentals of C# and .NET for desktop apps, and saw the importance of planning, code reviews, and regular testing for a smoother development process.
 
 ### Clara
    * What went well: producing functional code, working with backend and frontend where necessary, team cooperation and effective collaboration.
