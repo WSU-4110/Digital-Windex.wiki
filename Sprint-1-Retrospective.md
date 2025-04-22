@@ -10,7 +10,7 @@ Date: Feburary 18th, 2025
    * Keep Doing: Backend polishing and debugging.
 
 ### Kaavya 
-   * Start Doing:
+   * Start Doing: 
    * Keep Doing:
 
 ### Clara
@@ -18,8 +18,8 @@ Date: Feburary 18th, 2025
 * Keep Doing: Learning C# and .NET package use, figuring out command line interface
 
 ### Harini 
- * Start Doing:
- * Keep Doing:
+ * Start Doing: Write and implement SFC/DISM function with Clara
+ * Keep Doing: Working on how to use github
 
 ### Reshma 
 * Started Doing: Designing the first draft of how the UI would look and the features that are included in the project. 
