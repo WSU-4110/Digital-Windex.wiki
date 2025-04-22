@@ -11,7 +11,7 @@ Date: March 15th, 2025
    * Lessons Learned: Communication is key and work needs to be split up clearly from the beginning. Code reviews are essential to be efficient.
 
 ### Kaavya 
-   * What went well:
+   * What went well: 
    * Challenges:
    * Lessons Learned:
 
@@ -21,9 +21,9 @@ Date: March 15th, 2025
    * Lessons Learned: effective software development techniques, how to effectively use github and .NET and C#, how to make a desktop application that directly interfaces with the command prompt tool.
 
 ### Harini 
-   * What went well:
-   * Challenges:
-   * Lessons Learned:
+   * What went well: Getting my code to actually work, team collaboration, getting work done on time
+   * Challenges: Learning C# and github, mainly with the push and pull commands
+   * Lessons Learned: Learned a lot about github (there is still more to learn), how to code with C#
 
 ### Reshma 
    * What went well: The result of how the UI turned out, making sure all the features works and that the application is responsive.
