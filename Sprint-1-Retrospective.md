@@ -10,8 +10,8 @@ Date: Feburary 18th, 2025
    * Keep Doing: Backend polishing and debugging.
 
 ### Kaavya 
-   * Start Doing: 
-   * Keep Doing:
+   * Start Doing: Developed the front end and layout of the desktop application, initiated navigation features, and conducted user testing to enhance UI/UX
+   * Keep Doing: Fixing all the errors that we ran into while testing the frontend and adding the rest of the features.
 
 ### Clara
 * Start Doing: Write and implement SFC/DISM function
