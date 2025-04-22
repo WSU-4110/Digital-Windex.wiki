@@ -14,7 +14,7 @@ Date: March 5th, 2025
    * Keep Doing:
 
 ### Clara
-* Start Doing: create and implement system and driver updates. Start adding frontend features where necessary to assimilate to final product more easily.
+* Start Doing: create and implement system and driver updates. Create and implement log system. Add frontend features where necessary to assimilate to final product more easily + stay on schedule.
 * Keep Doing: debugging DISM, learning C# development-- some frontend.
 
 ### Harini 
