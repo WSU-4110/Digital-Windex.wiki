@@ -18,8 +18,8 @@ Date: March 5th, 2025
 * Keep Doing: debugging DISM, learning C# development-- some frontend.
 
 ### Harini 
- * Start Doing:
- * Keep Doing:
+ * Start Doing: Working on the Windows Memory diagnostics. Running Diagnostics on the RAM AND hard drive. 
+ * Keep Doing: Making the diagnostics run more smoothly and also learning github.
 
 ### Reshma 
 * Start Doing: Finishing up the front end and adding the updates page. Updating the UI and making the buttons and features more polished for a cleaner look. 
