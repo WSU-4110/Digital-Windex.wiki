@@ -10,8 +10,9 @@ Date: March 5th, 2025
    * Keep Doing: Overseeing work done by group, backend implementation. Polishing backend.
 
 ### Kaavya 
-   * Start Doing:
-   * Keep Doing:
+   * Start Doing: Resolved the Clean Corruption page to open within the same form, added essential buttons to the diagnostics, install, and malware pages, ran user test cases to assess usability, and addressed a navigation error.
+   * Keep Doing: Working with the backend programmers and adding in the features that they need. As well as making changes to the frontend to make it look more polished.
+
 
 ### Clara
 * Start Doing: create and implement system and driver updates. Create and implement log system. Add frontend features where necessary to assimilate to final product more easily + stay on schedule.
