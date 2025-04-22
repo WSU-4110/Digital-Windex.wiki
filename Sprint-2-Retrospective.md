@@ -6,8 +6,8 @@ Date: March 5th, 2025
 ***
  
 ### Angelo
-   * Start Doing:
-   * Keep Doing:
+   * Start Doing: Temp file cleaner to include Windows updates cleanup, DirectX cache etc. Add policies and any other backend/frontend implementation not done from last sprint. Code reviews. 
+   * Keep Doing: Overseeing work done by group, backend implementation. Polishing backend.
 
 ### Kaavya 
    * Start Doing:
