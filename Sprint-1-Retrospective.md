@@ -6,8 +6,8 @@ Date: Feburary 18th, 2025
 ***
  
 ### Angelo
-   * Start Doing:
-   * Keep Doing:
+   * Start Doing: As much of the basic implementations promised before Sprint 2. Polishing can be done later. Helping backend members with using Git.
+   * Keep Doing: Backend polishing and debugging.
 
 ### Kaavya 
    * Start Doing:
