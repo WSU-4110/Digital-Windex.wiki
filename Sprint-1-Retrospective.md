@@ -14,8 +14,8 @@ Date: Feburary 18th, 2025
    * Keep Doing:
 
 ### Clara
-* Start Doing:
-* Keep Doing:
+* Start Doing: Write and implement SFC/DISM function
+* Keep Doing: Learning C# and .NET package use, figuring out command line interface
 
 ### Harini 
  * Start Doing:
