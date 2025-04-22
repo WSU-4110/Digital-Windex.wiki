@@ -6,9 +6,9 @@ Date: March 15th, 2025
 ***
  
 ### Angelo
-   * What went well:
-   * Challenges:
-   * Lessons Learned:
+   * What went well: Research on C#/.NET and Windows Forms and understanding of how Windows OS interacts with the program paid off and allowed me to instruct and help the group on a lot of implementation. All of the promised features have some sort of implementation.
+   * Challenges: Learning new language and framework and troubleshooting on why some implementations cannot be done due to OS security and encoding. Having to do a lot of research before implementation.
+   * Lessons Learned: Communication is key and work needs to be split up clearly from the beginning. Code reviews are essential to be efficient.
 
 ### Kaavya 
    * What went well:
